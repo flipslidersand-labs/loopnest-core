@@ -9,6 +9,16 @@ Release type: `service`
 
 ---
 
+## Status / 現状
+
+- Updated: 2026-12-26
+- Stage: All 21 planned milestones (M01–M21), from quotes to invoicing, payments and email notifications, are implemented. The last code change was on 2026-11-02. No releases yet.
+- Next: Stop concurrent CI jobs from sharing Redis and port 3000 (#280). No new features are planned.
+
+- 更新日: 2026-12-26
+- 段階: 見積もりから請求、入金、メール通知まで、予定した 21 段階(M01〜M21)の実装が終わった。コードの最後の変更は 2026-11-02。リリースは無い。
+- 次にやること: CI の同時実行で、Redis とポート 3000 がぶつかる問題を直す(#280)。新しい機能の決まった予定はない。
+
 ## English
 
 A personal OS for building business systems. Constructs an integrated business platform modeled on a fictional company **LoopNest Tech** while growing a reusable library suite called **BizCore Toolkit**.
