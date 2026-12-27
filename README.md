@@ -9,6 +9,17 @@ Release type: `service`
 
 ---
 
+## Status / 現状
+
+- Updated / 更新日: 2026-12-27
+- Stage / 段階: The last commit on master is dated 2026-11-23; the README lists milestones M01-M21 as done / master の最後のコミットは 2026-11-23。README は M01〜M21 を完了としている
+- Next / 次にやること: Pass JWT_SECRET to the API container in infra/deploy/up.sh --with-api / infra/deploy/up.sh --with-api で API コンテナに JWT_SECRET を渡す
+
+## Analysis / 分析
+
+- [Analysis](docs/analysis.md) (Japanese): guidelines for changes, assessment, and improvements / 改修の指針・観点別の評価・改善点
+- [Metrics](docs/metrics.csv): weekly commits, pull requests, and issues / 週ごとのコミット・PR・Issue など
+
 ## English
 
 A personal OS for building business systems. Constructs an integrated business platform modeled on a fictional company **LoopNest Tech** while growing a reusable library suite called **BizCore Toolkit**.
