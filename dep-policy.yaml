@@ -1,11 +1,5 @@
 dependency_profile: node-t2@1
 
-overrides:
-  typescript:
-    version: "^5.6.0"
-    reason: "5.9.x へのアップグレード pending — Turbo/wrangler 互換性確認待ち"
-    expires: "2026-10-01"
-  prettier:
-    version: "^3.3.0"
-    reason: "3.6.x へのアップグレード pending"
-    expires: "2026-10-01"
+# typescript・prettier の例外(期限 2026-10-01)は外した。lock では typescript 5.9.3・prettier 3.9.6 が入っていて、
+# package.json の範囲も基準(5.9.3・3.6.2)に合わせた。
+overrides: {}
