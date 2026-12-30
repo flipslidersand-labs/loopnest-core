@@ -248,7 +248,7 @@ jobs:
   # 旧ステップは private の dev-infrastructure を既定の GITHUB_TOKEN で checkout して Not Found になり、
   # hashFiles ガードで黙ってスキップされていた。
   dep-policy:
-    uses: flipslidersand-labs/qa-workflows/.github/workflows/dep-policy.yml@27b40bcc092153b321962d04a0293e17b9d668b0
+    uses: flipslidersand-labs/qa-workflows/.github/workflows/dep-policy.yml@main
     with:
       policy-ref: 27b40bcc092153b321962d04a0293e17b9d668b0
 

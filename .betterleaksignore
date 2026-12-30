@@ -1,0 +1,7 @@
+# betterleaks が作り物の値として無視する値の fingerprint(SHA-256)。開発用・テスト用の固定値だけを書く。
+# generic-password tests/integration/portal_auth.sh
+0c60185839ff2327a5e881143cbb7ffd31b11727ed5c52a97013131f6453f5ec
+# curl-auth-header tests/integration/auth.sh
+0e9d220616f08345a714ee57d8516310770588484b5239844635f952965e34a6
+# generic-credential-uri .env.example, .github/workflows/ci.yml, compose.yml, infra/deploy/README.md, infra/deploy/up.sh, infra/migrations/run.sh, init-REDACTED-core.sh, packages/bizcore-db/drizzle.config.ts, tests/integration/lib.sh, tests/integration/overdue_scan.sh, tests/integration/recurring.sh, tests/integration/run-all.sh
+5250c2f388e6a2ccd645b0cb11c29693427b669960796b3aaed0b4381c94895b
