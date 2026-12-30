@@ -24,7 +24,7 @@ jobs:
     # Runner comes from the GATE_RUNNER repository variable (required, no default:
     # ADR-010 for public repos). PostgreSQL and Redis are started via apt rather
     # than Docker services, so the job works without a Docker socket.
-    runs-on: ${{ vars.GATE_RUNNER }}
+    runs-on: ${{ github.event.pull_request && github.event.pull_request.head.repo.full_name != github.repository && 'ubuntu-latest' || vars.GATE_RUNNER }}
     permissions:
       contents: read
       pull-requests: write
@@ -263,7 +263,7 @@ jobs:
       github.event.pull_request.draft == false &&
       github.actor != 'github-actions[bot]' &&
       vars.OLLAMA_URL != ''
-    runs-on: ${{ vars.GATE_RUNNER }}
+    runs-on: ${{ github.event.pull_request && github.event.pull_request.head.repo.full_name != github.repository && 'ubuntu-latest' || vars.GATE_RUNNER }}
     permissions:
       pull-requests: write
 
